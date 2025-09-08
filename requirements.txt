@@ -1,0 +1,7 @@
+piplite
+numpy
+pandas
+seaborn
+matplotlib
+scipy
+statsmodels
